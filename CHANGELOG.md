@@ -2,6 +2,9 @@
 
 What changed in each version of [Photo Ctrl](https://woodwerd.github.io/photo-ctrl/), newest first. Versions are x-numbers while Photo Ctrl is a public beta.
 
+## x0.0.2 · 2026-12-27
+- The All WOODWERD tools menu now sorts the tools by what you want to do: track, label, print, review, control or plan. It's in larger type, and it adds Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library.
+
 ## x0.0.1 · 2026-11-05
 - Connect your own private GitHub repo for photos. A public repo is refused.
 - Take a set of photos of a box, a stack or the inside of a drawer with the phone's camera, or choose them from the library, with a box ID and a note.
