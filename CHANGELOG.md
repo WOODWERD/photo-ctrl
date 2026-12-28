@@ -2,6 +2,9 @@
 
 What changed in each version of [Photo Ctrl](https://woodwerd.github.io/photo-ctrl/), newest first. Versions are x-numbers while Photo Ctrl is a public beta.
 
+## x0.0.4 · 2026-12-27
+- The All WOODWERD tools menu lists Know Tools, guides to using hand tools correctly.
+
 ## x0.0.3 · 2026-12-27
 - The All WOODWERD tools menu lists Tool Profiles, the shared library of tool profiles.
 
