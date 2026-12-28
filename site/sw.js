@@ -1,5 +1,5 @@
 // Offline: network first, cache as a fallback. Photos never pass through here; they go straight to api.github.com.
-const VERSION = 'photo-ctrl-x0.0.2';
+const VERSION = 'photo-ctrl-x0.0.3';
 const FILES = ['./', 'index.html', 'guide.html', 'tokens.css', 'styles.css', 'chrome.js', 'core.js', 'github.js', 'store.js', 'image.js', 'qr.js', 'systainers.js', 'app.js', 'manifest.webmanifest',
   'fonts/Inter-Regular.woff2', 'fonts/Inter-Medium.woff2', 'fonts/Inter-SemiBold.woff2', 'fonts/Inter-Bold.woff2', 'fonts/jetbrains-mono-latin-400-normal.woff2', 'fonts/jetbrains-mono-latin-500-normal.woff2', 'favicon.svg'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
