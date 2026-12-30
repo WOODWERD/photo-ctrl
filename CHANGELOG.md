@@ -2,6 +2,9 @@
 
 What changed in each version of [Photo Ctrl](https://woodwerd.github.io/photo-ctrl/), newest first. Versions are x-numbers while Photo Ctrl is a public beta.
 
+## x0.0.6 · 2026-12-29
+- Know Tools moved to Know it, a new group in the All WOODWERD tools menu.
+
 ## x0.0.5 · 2026-12-28
 - The page's title says what the tool is for, so searches can find it.
 
