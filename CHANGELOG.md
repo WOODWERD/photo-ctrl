@@ -2,6 +2,9 @@
 
 What changed in each version of [Photo Ctrl](https://woodwerd.github.io/photo-ctrl/), newest first. Versions are x-numbers while Photo Ctrl is a public beta.
 
+## x0.0.7 · 2026-12-29
+- The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.
+
 ## x0.0.6 · 2026-12-29
 - Know Tools moved to Know it, a new group in the All WOODWERD tools menu.
 
